@@ -190,6 +190,12 @@
       "path": "Spot the Dangerous Criminal/index.html",
       "tags": [
         "PSY001"
+      ],
+      "links": [
+        {
+          "label": "Three-round version",
+          "path": "Spot the Dangerous Criminal/demo.html"
+        }
       ]
     },
     {

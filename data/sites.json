@@ -966,6 +966,16 @@
       ]
     },
     {
+      "id": "io-and-school",
+      "repo": "PSY170",
+      "name": "Improving College Through I/O Psychology",
+      "summary": "Students diagnose which part of college is failing them, find classmates with the same weakness, then draft a strategy together through a bracket and leave with an action plan.",
+      "path": "IO-and-School/index.html",
+      "tags": [
+        "PSY170"
+      ]
+    },
+    {
       "id": "push-ups",
       "repo": "push-ups",
       "name": "Push-Ups",

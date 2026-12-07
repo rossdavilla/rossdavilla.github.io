@@ -101,6 +101,11 @@
       "ignore": [
         "index.html"
       ]
+    },
+    "PSY170": {
+      "ignore": [
+        "**/standalone-*.html"
+      ]
     }
   },
   "apps": [

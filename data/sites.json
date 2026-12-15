@@ -106,6 +106,12 @@
       "ignore": [
         "**/standalone-*.html"
       ]
+    },
+    "classroom-response": {
+      "ignore": [
+        "web/instructor.html",
+        "test-data/**"
+      ]
     }
   },
   "apps": [
@@ -999,6 +1005,17 @@
       "tags": [
         "PSY001",
         "PSY157"
+      ]
+    },
+    {
+      "id": "monocle",
+      "repo": "classroom-response",
+      "name": "Monocle",
+      "summary": "A free Top Hat stand-in, still being built: students sign in with a code sent to their school email and are matched to their Canvas roster, with live polls and attendance coming next.",
+      "path": "web/index.html",
+      "url": "https://poll.ravilla.org/",
+      "tags": [
+        "tools"
       ]
     }
   ]

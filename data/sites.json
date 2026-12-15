@@ -110,6 +110,7 @@
     "classroom-response": {
       "ignore": [
         "web/instructor.html",
+        "web/present.html",
         "test-data/**"
       ]
     }

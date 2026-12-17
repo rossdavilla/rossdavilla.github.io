@@ -1012,11 +1012,18 @@
       "id": "monocle",
       "repo": "classroom-response",
       "name": "Monocle",
-      "summary": "A free Top Hat stand-in, still being built: students sign in with a code sent to their school email and are matched to their Canvas roster, with live polls and attendance coming next.",
+      "summary": "A free Top Hat stand-in: live polls, attendance with a rotating code and location check, and per-day grade export to Canvas; students sign in with a code sent to their school email.",
       "path": "web/index.html",
       "url": "https://poll.ravilla.org/",
       "tags": [
         "tools"
+      ],
+      "links": [
+        {
+          "label": "Check my setup (students test their phone's location)",
+          "path": "web/setup/index.html",
+          "url": "https://poll.ravilla.org/setup/"
+        }
       ]
     }
   ]

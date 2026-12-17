@@ -113,6 +113,11 @@
         "web/present.html",
         "test-data/**"
       ]
+    },
+    "IO-Psychology": {
+      "stripTitle": [
+        " · Industrial/Organizational Psychology$"
+      ]
     }
   },
   "apps": [
@@ -682,6 +687,30 @@
         {
           "label": "PSYCH-110 syllabus",
           "path": "psych110syllabus.html"
+        },
+        {
+          "label": "About the author",
+          "path": "author.html"
+        }
+      ]
+    },
+    {
+      "id": "io-psychology-textbook",
+      "repo": "IO-Psychology",
+      "name": "Industrial/Organizational Psychology",
+      "summary": "An open online textbook by Dr. Ross Avilla on the science of people at work, with pop-up definitions and practice questions.",
+      "path": "index.html",
+      "tags": [
+        "PSY170",
+        "textbook"
+      ],
+      "covers": [
+        "chapter*/**"
+      ],
+      "links": [
+        {
+          "label": "Table of contents",
+          "path": "toc.html"
         },
         {
           "label": "About the author",

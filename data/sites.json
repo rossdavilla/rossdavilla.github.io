@@ -111,6 +111,7 @@
       "ignore": [
         "web/instructor.html",
         "web/present.html",
+        "web/exam/**",
         "test-data/**"
       ]
     },
